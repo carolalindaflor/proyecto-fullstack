@@ -1,22 +1,54 @@
 # Sistema E-commerce Voke Brasil
 
 Simulación fullstack de una tienda de productos electrónicos, desarrollada con React, Node.js, Express y PostgreSQL. El proyecto incluye catálogo, categorías y marcas dinámicas, cuentas de cliente, carrito, pagos simulados, seguimiento logístico y panel administrativo.
+<div align="center">
 
-## User Stories
+# 💻 VOKE BRASIL
 
-| Usuário | Ação | Descrição |
-| :--- | :--- | :--- |
-| Visitante | eu posso... | Visualizar todos os produtos disponíveis na loja |
-| Visitante | eu posso... | Consultar os detalhes de um produto, incluindo preço, descrição e imagem |
-| Visitante | eu posso... | Pesquisar produtos por nome ou categoria |
-| Usuário cadastrado | eu posso... | Criar uma conta e fazer login |
-| Usuário (logado) | eu posso... | Adicionar produtos ao meu carrinho |
-| Usuário (logado) | eu posso... | Alterar a quantidade ou remover produtos do carrinho |
-| Usuário (logado) | eu posso... | Finalizar uma compra (checkout) |
-| Administrador | eu posso... | Cadastrar novos produtos |
-| Administrador | eu posso... | Atualizar as informações e os preços dos produtos |
-| Administrador | eu posso... | Excluir produtos do catálogo |
-| Administrador | eu posso... | Consultar e gerenciar os registros do sistema, conforme as permissões definidas |
+### Sistema E-commerce de Productos Tecnológicos
+
+**Una experiencia digital para descubrir y comprar tecnología.**
+
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express-API-000000?logo=express)](https://expressjs.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)](https://www.postgresql.org/)
+
+</div>
+
+---
+
+## 🚀 Sobre el proyecto
+
+Voke Brasil es una plataforma de comercio electrónico de productos tecnológicos, desarrollada como proyecto colaborativo Full Stack.
+
+La aplicación integra una interfaz de compra, gestión de productos, cuentas de usuario y un panel administrativo.
+
+## ✨ Funcionalidades principales
+
+- 🛍️ Catálogo de productos y categorías.
+- 🔎 Consulta de productos y detalles.
+- 👤 Registro e inicio de sesión.
+- 🛒 Carrito de compras y checkout.
+- 💳 Simulación de pagos.
+- 📦 Seguimiento de pedidos.
+- ⚙️ Panel administrativo.
+- 🔐 Autenticación y control de permisos.
+
+## 🧰 Tecnologías
+
+| Área | Tecnologías |
+|---|---|
+| Frontend | React, Vite, CSS |
+| Backend | Node.js, Express |
+| Base de datos | PostgreSQL |
+| Autenticación | JWT |
+| Despliegue | GitHub Pages y Render |
+
+---
+
+## 📚 Documentación
+
 
 ## Tecnologías
 
